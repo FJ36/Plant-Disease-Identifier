@@ -1,0 +1,11 @@
+{
+  "name": "Plant Disease Identifier",
+  "description": "AI-powered tool to identify plants and detect diseases from leaf photos with organic treatment suggestions.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "Image Recognition",
+    "AI Analysis"
+  ]
+}
